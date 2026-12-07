@@ -125,6 +125,27 @@ const COURSES = [
     status: 'open'
   },
   {
+    id: 'isu-yoga-living-culture',
+    category: 'isu-yoga',
+    target: '個人向け',
+    bookingType: 'external',
+    timeOfDay: 'morning',
+    name: 'いすヨーガ（リビングカルチャー高松）',
+    venue: 'リビングカルチャーセンター 高松校',
+    scheduleText: '毎月第1水曜日・10:00〜11:00',
+    nextDate: '2027-01-06',
+    nextDateText: '2027年1月6日（水）開講',
+    time: '10:00〜11:00',
+    capacity: '定員はお問い合わせください',
+    price: '体験1回 1,650円（教材費なし）',
+    image: 'images/isu-yoga-class.jpg',
+    catch: '椅子に座って、無理なく心と体を整える。',
+    description: 'いすに座ったまま、ゆったりした呼吸に合わせて体を動かします。難しいポーズや激しい動きはないので、体がかたい方、運動が苦手な方も気軽に始められます。\n肩・背中・腰まわりを心地よく伸ばして、こわばりをほぐす時間に。ゆっくり感じながら動くことで、体の内側の感覚「内受容感覚」を育て、ゆらぎにくい心と体へ。\n\n※体験後、そのまま途中入会もできます。\n\n所在地：香川県高松市丸亀町6-1 フェスタ1ビル3階',
+    belongings: ['動きやすい服装', 'タオル', '飲み物'],
+    facilityNote: 'リビングカルチャーセンター高松校（TEL：<a href="tel:0878111777" style="color:var(--sage-dark); font-weight:700;">087-811-1777</a>）の窓口・カルチャー会員申し込みより直接お申し込みください。詳細は<a href="https://culture.takalivi.com/course" target="_blank" rel="noopener" style="color:var(--sage-dark); font-weight:700;">公式サイト</a>をご確認ください。',
+    status: 'open'
+  },
+  {
     id: 'mindfulness-sansan-thursday',
     category: 'mindfulness-yoga',
     target: '個人向け',
