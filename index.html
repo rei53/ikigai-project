@@ -295,12 +295,17 @@
   .section-lead { color: var(--muted); font-size: clamp(0.9rem, 2.2vw, 1rem); max-width: 680px; margin-bottom: 54px; }
   .center { text-align: center; margin-left: auto; margin-right: auto; }
 
-  /* ヒーローの下の一行（なぜ「よく眠り、よく生きる」なのか） */
-  .why-sleep { background: var(--warm); padding: 44px 24px; }
-  .why-line {
-    max-width: 760px; margin: 0 auto; text-align: center; font-weight: 700;
-    font-size: clamp(0.9rem, 2.2vw, 1rem); line-height: 2.1; color: var(--sage-dark);
+  /* ヒーローの下の「姿勢が、ねむりをつくる」 */
+  .why-sleep { background: var(--white); padding: 56px 24px 50px; }
+  .why-line { max-width: 680px; margin: 0 auto; text-align: center; }
+  .why-line h2 {
+    font-family: 'Noto Serif JP', serif; font-size: 1.05rem; font-weight: 700;
+    color: var(--sage-dark); margin-bottom: 16px;
   }
+  .why-line p { font-size: 0.9rem; line-height: 2.1; color: var(--muted); }
+  .why-line strong { font-weight: 700; color: var(--sage-dark); }
+  .why-rule { display: block; width: 36px; height: 1px; background: var(--line); margin: 22px auto; }
+  .why-line .why-tagline { color: var(--sage-dark); }
 
   /* ─── ABOUT / STORY ─── */
   .about { background: var(--white); }
@@ -914,7 +919,12 @@
 </header>
 
 <section class="why-sleep" id="whysleep">
-  <p class="why-line reveal">姿勢が良くなると、前頭葉がシャキッと働き、自律神経も整って、ねむりが深くなる。<br>いくつになっても、同じです。だから、「よく眠り、よく生きる」。</p>
+  <div class="why-line reveal">
+    <h2>姿勢が、ねむりをつくる</h2>
+    <p>背すじ（脊柱起立筋）が立つと、胸がひらいて肺活量が上がります。<br>呼吸で取り込む酸素が増え、脳の血行がよくなります。<br>すると<strong>前頭葉</strong>がシャキッと働き、<strong>自律神経</strong>も整って、睡眠がとれるようになります。</p>
+    <span class="why-rule" aria-hidden="true"></span>
+    <p class="why-tagline">いくつになっても、同じです。<br>よく眠り、よく生きる。</p>
+  </div>
 </section>
 
 <section class="about" id="about">
@@ -971,13 +981,6 @@
         <li><strong>ふれあいと呼吸</strong>で触覚を使い、気持ちが落ち着く感覚を、からだで覚えていきます</li>
       </ul>
       <p>上手にできることは目指しません。「いま、自分のからだはこう感じている」と気づけること。その積み重ねが、学びにも、人との関わりにも、生きる力の土台になります。</p>
-    </div>
-
-    <div class="kankaku-box reveal">
-      <h3>姿勢が、ねむりをつくる</h3>
-      <p>背すじ（脊柱起立筋）が立つと、胸がひらいて肺活量が上がります。呼吸で取り込む酸素が増え、脳の血行がよくなります。すると<strong>前頭葉</strong>がシャキッと働き、<strong>自律神経</strong>も整って、睡眠がとれるようになります。</p>
-      <p>ねむる前の「まねまねヨーガ」は、親子でまねっこしながらからだを動かすあそびです。一日でかたよった姿勢をリセットして、ねむりへの入口をつくります。</p>
-      <p>この仕組みは、おとなも同じです。<strong>いすヨーガ</strong>や<strong>マインドフルネスヨーガ</strong>でも、まず姿勢と呼吸から整えていきます。</p>
     </div>
     <div class="yoga-video-wrap reveal">
       <video class="yoga-video" controls playsinline preload="none" poster="images/kodomo-yoga-poster.jpg">
