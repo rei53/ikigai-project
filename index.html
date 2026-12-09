@@ -306,6 +306,14 @@
   .why-line strong { font-weight: 700; color: var(--sage-dark); }
   .why-rule { display: block; width: 36px; height: 1px; background: var(--line); margin: 22px auto; }
   .why-line .why-tagline { color: var(--sage-dark); }
+  .why-line p span { display: block; }
+  @media (max-width: 680px) {
+    .why-sleep { padding: 44px 20px 40px; }
+    .why-line { text-align: left; }
+    .why-line h2 { text-align: center; }
+    .why-line p span { display: inline; }
+    .why-line .why-tagline { text-align: center; }
+  }
 
   /* ─── ABOUT / STORY ─── */
   .about { background: var(--white); }
@@ -921,9 +929,9 @@
 <section class="why-sleep" id="whysleep">
   <div class="why-line reveal">
     <h2>姿勢が、ねむりをつくる</h2>
-    <p>背すじ（脊柱起立筋）が立つと、胸がひらいて肺活量が上がります。<br>呼吸で取り込む酸素が増え、脳の血行がよくなります。<br>すると<strong>前頭葉</strong>がシャキッと働き、<strong>自律神経</strong>も整って、睡眠がとれるようになります。</p>
+    <p><span>背すじ（脊柱起立筋）が立つと、胸がひらいて肺活量が上がります。</span><span>呼吸で取り込む酸素が増え、脳の血行がよくなります。</span><span>すると<strong>前頭葉</strong>がシャキッと働き、<strong>自律神経</strong>も整って、睡眠がとれるようになります。</span></p>
     <span class="why-rule" aria-hidden="true"></span>
-    <p class="why-tagline">いくつになっても、同じです。<br>よく眠り、よく生きる。</p>
+    <p class="why-tagline">よく眠り、よく生きる。</p>
   </div>
 </section>
 
