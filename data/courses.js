@@ -72,7 +72,7 @@ const HOSENJI_MAMA_TEMPLATE = {
   price: '1回 1,500円',
   amount: 1500,
   videoAddonPrice: 1000,
-  image: 'images/hosenji-mama-class.jpg',
+  image: 'images/mama-yoga-bear.jpg',
   catch: 'ママ（パパ）の笑顔は、子どもにとって最高の「安心基地」。',
   description: 'お子さんを連れてご参加いただけるクラスです。\n泣いても、動き回っても大丈夫。静かな座禅堂で、まずはママ自身の呼吸と身体に意識を向ける時間を過ごします。\nお子さんも一緒に楽しめる動きを取り入れながら、無理のないペースで進めます。',
   items: ['ママのためのヨーガ（お子さんと一緒に）'],
