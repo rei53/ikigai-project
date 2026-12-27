@@ -252,7 +252,7 @@ const COURSES = [
 // のように書き換え、メール文面用の SELF_CARE_VIDEO_VIEWING_NOTE（gas/Config.gs）も同じ文に合わせて、
 // Apps Scriptを貼り替えて再デプロイしてください。
 // 今回の募集の視聴期限。次の募集では、ここと gas/Config.gs の SELF_CARE_VIDEO_DEADLINE を書き換える。
-const VIDEO_DEADLINE_DATE = '2026-12-14';
+const VIDEO_DEADLINE_DATE = '2027-01-24';
 const VIDEO_DEADLINE_TEXT = (function () {
   const [y, m, d] = VIDEO_DEADLINE_DATE.split('-').map(Number);
   const week = ['日', '月', '火', '水', '木', '金', '土'][new Date(y, m - 1, d).getDay()];
@@ -272,7 +272,7 @@ COURSES.push({
   bookingType: 'internal',
   standalone: true,
   timeOfDay: null,
-  name: 'セルフケア動画「冬の血管ケア」（11月の動画）',
+  name: 'セルフケア動画「パパっと姿勢・太陽礼拝・呼吸法」（8分×2本）',
   venue: 'オンライン（動画視聴）',
   scheduleText: 'いつでもお申し込みいただけます',
   nextDate: null,
@@ -285,10 +285,10 @@ COURSES.push({
     { id: 'other', label: 'その他のレッスンを受講中の方', amount: 1500 },
     { id: 'none', label: 'レッスンを受講していない方', amount: 2500 }
   ],
-  image: 'images/mindfulness-side-stretch.jpg',
-  catch: '脚の血管をのばして、冬のからだを巡らせる。',
-  description: `脚の5つの動脈を伸ばす「血管のばし」。ゆっくり動いて巡らせ、深い呼吸でからだを落ち着かせます。\nレッスンで行っているセルフケアを、ご自宅でも続けていただけるようまとめた動画です。短い時間でも、日々の習慣にすることで身体は変わっていきます。\n\n${VIDEO_VIEWING_NOTE}\n視聴URLと注意事項は、ご入金の確認後に公式LINEよりお送りします。`,
-  items: ['脚の5つの動脈をのばす「血管のばし」', '深い呼吸でからだを落ち着かせる時間', VIDEO_VIEWING_PERIOD],
+  image: 'images/online-yoga.jpg',
+  catch: '8分で、パパっと整える朝。',
+  description: `「パパっと姿勢」「太陽礼拝」「呼吸法」を、8分にまとめました。朝のうちに整えておくと、一日を軽やかに過ごしやすくなります。\n同じ内容を2本ご用意しました。①は斜め向きで動きが見やすく、シャバーサナの姿勢の作り方もお伝えしています。②は正面から、少し短めに。はじめての方は①からどうぞ。お申し込みの方は、2本ともご覧いただけます。\n痛みのあるときは、お休みくださいね。\n\n${VIDEO_VIEWING_NOTE}\n視聴URLと注意事項は、ご入金の確認後に公式LINEよりお送りします。`,
+  items: ['パパっと姿勢', '太陽礼拝', '呼吸法', '8分×2本（①斜め向き・シャバーサナの作り方つき／②正面から短め）', VIDEO_VIEWING_PERIOD],
   belongings: ['ヨガマット または バスタオル（お持ちの方）'],
   status: 'open'
 });
