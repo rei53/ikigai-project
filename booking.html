@@ -84,6 +84,8 @@
   .booking-desc { color: var(--muted); font-size: 0.95rem; margin-bottom: 22px; line-height: 1.9; }
   .booking-desc p { margin-bottom: 12px; }
   .booking-desc p:last-child { margin-bottom: 0; }
+  .booking-desc .desc-item { margin-bottom: 2px; padding-left: 1.3em; text-indent: -1.3em; }
+  .booking-desc .desc-item + p:not(.desc-item) { margin-top: 12px; }
   .detail-list { margin-bottom: 22px; }
   .detail-list h3 { font-size: 0.86rem; color: var(--sage-dark); margin-bottom: 8px; }
   .detail-list ul { list-style: none; padding: 0; }
@@ -295,8 +297,10 @@
   }
 
   function renderDescription(c) {
-    // 改行ごとに段落に分けると、スマートフォンでも文のまとまりが見分けやすい
-    const desc = (c.description || '').split('\n').map(l => l.trim()).filter(Boolean).map(l => `<p>${l}</p>`).join('');
+    // 改行ごとに段落に分けると、スマートフォンでも文のまとまりが見分けやすい。
+    // ①②・ で始まる行は箇条書きとして、行間を詰めてぶら下げて並べる。
+    const desc = (c.description || '').split('\n').map(l => l.trim()).filter(Boolean)
+      .map(l => `<p${/^[①-⑳・]/.test(l) ? ' class="desc-item"' : ''}>${l}</p>`).join('');
     const catchLine = c.catch ? `<p class="booking-catch">${c.catch}</p>` : '';
     const itemsBlock = c.items && c.items.length
       ? `<div class="detail-list"><h3>内容</h3><ul>${c.items.map(i => `<li>${i}</li>`).join('')}</ul></div>`
