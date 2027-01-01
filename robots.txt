@@ -1,4 +1,87 @@
+# IKIGAIプロジェクト® — https://ikigai-prj.com/
+# 検索エンジン・生成AIのクローラーに、サイト全体の閲覧を許可しています。
+# 管理ページ（admin.html）のみ、すべてのクローラーに対して非公開です。
+
 User-agent: *
+Allow: /
+Disallow: /admin.html
+
+# ─── 検索エンジン ───
+User-agent: Googlebot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Applebot
+Allow: /
+Disallow: /admin.html
+
+# ─── 生成AI・AI検索 ───
+# ChatGPT（OpenAI）
+User-agent: GPTBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin.html
+
+# Claude（Anthropic）
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin.html
+
+# Gemini / Google AI（AI Overviews・Gemini の学習とグラウンディング）
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin.html
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin.html
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin.html
+
+# Microsoft Copilot
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /admin.html
+
+# Meta AI
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /admin.html
+
+# Amazon（Alexa・Rufus など）
+User-agent: Amazonbot
+Allow: /
+Disallow: /admin.html
+
+# Common Crawl（多くの生成AIの学習データの元になっています）
+User-agent: CCBot
 Allow: /
 Disallow: /admin.html
 
