@@ -165,7 +165,7 @@
               "@type": "CourseInstance",
               "courseMode": "offline",
               "courseSchedule": { "@type": "Schedule", "repeatFrequency": "P1M", "byDay": "Sunday", "startTime": "09:30", "endTime": "10:30" },
-              "location": { "@type": "Place", "name": "法泉寺 座禅堂", "address": { "@type": "PostalAddress", "addressLocality": "高松市", "addressRegion": "香川県", "addressCountry": "JP" } },
+              "location": { "@type": "Place", "name": "法泉寺 座禅堂", "description": "商工会議所の向かいにある街なかの禅寺", "address": { "@type": "PostalAddress", "addressLocality": "高松市", "addressRegion": "香川県", "addressCountry": "JP" } },
               "instructor": { "@id": "https://ikigai-prj.com/#reiko-yoda" }
             }
           }
@@ -202,7 +202,7 @@
             "hasCourseInstance": {
               "@type": "CourseInstance",
               "courseMode": "offline",
-              "location": { "@type": "Place", "name": "法泉寺 座禅堂", "address": { "@type": "PostalAddress", "addressLocality": "高松市", "addressRegion": "香川県", "addressCountry": "JP" } },
+              "location": { "@type": "Place", "name": "法泉寺 座禅堂", "description": "商工会議所の向かいにある街なかの禅寺", "address": { "@type": "PostalAddress", "addressLocality": "高松市", "addressRegion": "香川県", "addressCountry": "JP" } },
               "instructor": { "@id": "https://ikigai-prj.com/#reiko-yoda" }
             }
           }
@@ -216,7 +216,7 @@
             "url": "https://ikigai-prj.com/#program",
             "inLanguage": "ja",
             "provider": { "@id": "https://ikigai-prj.com/#organization" },
-            "offers": { "@type": "Offer", "price": "880", "priceCurrency": "JPY", "category": "1回（お子さま1名につき）" },
+            "offers": { "@type": "AggregateOffer", "priceCurrency": "JPY", "lowPrice": "880", "description": "参加費は会場により異なります（サンサン館みきの場合、1回880円・お子さま1名につき）" },
             "hasCourseInstance": {
               "@type": "CourseInstance",
               "courseMode": "offline",
@@ -234,7 +234,7 @@
             "url": "https://ikigai-prj.com/#program",
             "inLanguage": "ja",
             "provider": { "@id": "https://ikigai-prj.com/#organization" },
-            "offers": { "@type": "Offer", "price": "1650", "priceCurrency": "JPY", "category": "体験1回（教材費なし）" },
+            "offers": { "@type": "AggregateOffer", "priceCurrency": "JPY", "lowPrice": "1650", "description": "参加費は会場により異なります（リビングカルチャーセンター高松校の場合、体験1回1,650円・教材費なし）" },
             "hasCourseInstance": {
               "@type": "CourseInstance",
               "courseMode": "offline",
@@ -283,7 +283,7 @@
           "item": {
             "@type": "Course",
             "name": "研修：人的環境支援（MBPBS）",
-            "description": "教育・介護・福祉・医療の現場で人を支える方々、保護者の方へ向けた研修。マインドフルネスとトラウマインフォームドケアの眼差しから、「気づき」から「立ち止まった対応」へと向かう力を育てます。感情労働による離職予防、燃え尽き（バーンアウト）予防にも。",
+            "description": "教育・介護・福祉・医療の現場で人を支える方々、保護者の方へ向けた研修。マインドフルネスとトラウマインフォームドケアの眼差しから、「気づき」から「立ち止まった対応」へと向かう力を育てます。感情労働による離職予防、燃え尽き（バーンアウト）予防にも。企業・団体のメンタルヘルス対策や福利厚生としてもご活用いただけます。",
             "url": "https://ikigai-prj.com/#program",
             "inLanguage": "ja",
             "provider": { "@id": "https://ikigai-prj.com/#organization" },
@@ -293,6 +293,85 @@
               "instructor": { "@id": "https://ikigai-prj.com/#reiko-yoda" }
             }
           }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ikigai-prj.com/#faq",
+      "name": "よくある質問 ｜ IKIGAIプロジェクト®",
+      "inLanguage": "ja",
+      "isPartOf": { "@id": "https://ikigai-prj.com/#webpage" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "寺ヨガは宗教的な行事ですか？ 檀家でなくても参加できますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "宗教的な行事ではありません。会場としてお寺の座禅堂・ご本堂をお借りしています。檀家の方でなくても、どなたでもご参加いただけます。静かな空間で身体を心地よく動かし、ゆっくり息を深くしていく時間です。" }
+        },
+        {
+          "@type": "Question",
+          "name": "ヨガは初めてですが、大丈夫ですか？ 体がかたくても？",
+          "acceptedAnswer": { "@type": "Answer", "text": "大丈夫です。むしろ、そういう方にこそ体験していただきたいと思っています。ポーズが上手にできることは目指していません。「いま、自分のからだはこう感じている」と気づくことが、このヨーガの中心です。ご自身の呼吸に合わせて、無理のない範囲で動いてください。" }
+        },
+        {
+          "@type": "Question",
+          "name": "男性も参加できますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "はい、男性の方もご参加いただけます。法泉寺の寺ヨガは、経営者・管理職の方にもご案内しています。頭を休めたいときこそ、からだから整えてみてください。" }
+        },
+        {
+          "@type": "Question",
+          "name": "どこで開催していますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "高松市内の寺院（法泉寺・西方寺）、サンサン館みき（香川県三木町）、リビングカルチャーセンター高松校、瀬戸内フィットネスのほか、放課後児童クラブ・子育て支援施設・地域コミュニティなど、高松市周辺6拠点で活動しています。法泉寺は、商工会議所の向かいにある街なかの禅寺です。" }
+        },
+        {
+          "@type": "Question",
+          "name": "法泉寺の寺ヨガは、いつ開催していますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "月1回、日曜の朝9時30分から10時30分までです。第何日曜かは月によって変わりますので、開催日はスケジュールでご確認ください。" }
+        },
+        {
+          "@type": "Question",
+          "name": "参加費はいくらですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "寺ヨガ（法泉寺・西方寺）は1回2,000円、ママのためのYOGA with kidsも1回2,000円です。こどもヨーガといすヨーガは、会場によって参加費が異なります（こどもヨーガは1回880円から、いすヨーガは体験1回1,650円から）。オンラインのセルフケア動画は1,000円〜2,500円です。会場へ直接お申し込みいただく講座は、各会場の規定によりますので、くわしくはスケジュールの各講座をご確認ください。" }
+        },
+        {
+          "@type": "Question",
+          "name": "ヨガマットや着替えは必要ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "法泉寺の寺ヨガは、ヨガマットまたはバスタオルと、飲み物をお持ちください。西方寺の寺ヨガは持ち物も着替えも不要です。普段着のまま、そのままお越しいただけます。" }
+        },
+        {
+          "@type": "Question",
+          "name": "子どもを連れて参加できますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "「ママのためのYOGA with kids」（法泉寺 座禅堂・45分・1回2,000円・定員10組）は、お子さんを連れてご参加いただけます。泣いても、動き回っても大丈夫です。お子さんも一緒に楽しめる動きを取り入れながら、無理のないペースで進めます。" }
+        },
+        {
+          "@type": "Question",
+          "name": "定員は何名ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "法泉寺・西方寺の寺ヨガは定員10名、ママのためのYOGA with kidsは定員10組です。" }
+        },
+        {
+          "@type": "Question",
+          "name": "申し込みと支払いの方法を教えてください。",
+          "acceptedAnswer": { "@type": "Answer", "text": "このサイトのお申し込みフォームからお進みください。お支払いはPayPay決済またはゆうちょ銀行振込で、原則として事前決済制です。決済の確認をもって予約確定となります。会場が主催する講座は、各会場へ直接お申し込みください。" }
+        },
+        {
+          "@type": "Question",
+          "name": "キャンセルはできますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "お支払い後のご返金はいたしかねます。前日までにご連絡いただければ、別の日程へお振り替えいただけます。体調不良の場合はご相談ください。主催者都合による中止の場合は、全額返金いたします。" }
+        },
+        {
+          "@type": "Question",
+          "name": "オンラインで受けられますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "1回8〜10分のセルフケア動画をご用意しています。ご入金の確認後、公式LINEより視聴URLをお送りします。" }
+        },
+        {
+          "@type": "Question",
+          "name": "園・学校・施設での研修をお願いできますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "はい。教育・介護・福祉・医療の現場の方や、保護者の方へ向けた研修・ワークショップを行っています。MBPBS（Mindfulness-Based Positive Behavior Support）をベースに、マインドフルネスとトラウマインフォームドケアの視点から、支援する側ご自身を見つめ直す内容です。企業・団体のメンタルヘルス対策や福利厚生としてもご活用いただけます。お問い合わせフォームまたは公式LINEよりご相談ください。" }
+        },
+        {
+          "@type": "Question",
+          "name": "こどもヨーガは、普通のキッズヨガと何が違いますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "単にポーズをとるだけではなく、保育・教育・福祉・心理の学問的な裏付けをベースにしています。ポーズやふれあいあそびの中で前庭覚・固有覚・触覚をたっぷり使い、感覚統合を育てます。上手にできることは目指しません。「いま、自分のからだはこう感じている」と気づけること。その積み重ねが、学びにも、人との関わりにも、生きる力の土台になります。" }
         }
       ]
     }
@@ -1036,6 +1115,38 @@
   }
 
   /* ─── PROFILE ─── */
+
+  /* ─── FAQ（よくある質問）。details/summary なので JS なしで開閉でき、
+     閉じたままでも中の文章は HTML に存在するため、検索エンジンと生成AIが読める。 ─── */
+  .faq { background: var(--warm); }
+  .faq-list { max-width: 820px; margin: 0 auto; }
+  .faq-item {
+    background: var(--white); border: 1px solid var(--line); border-radius: 14px;
+    margin-bottom: 12px; box-shadow: var(--shadow-sm); overflow: hidden;
+  }
+  .faq-item summary {
+    list-style: none; cursor: pointer; position: relative;
+    padding: 20px 54px 20px 24px;
+    font-family: 'Noto Serif JP', serif; font-weight: 600; font-size: 0.98rem;
+    color: var(--sage-dark); line-height: 1.7;
+    transition: background 0.2s ease;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: ''; position: absolute; right: 26px; top: 50%;
+    width: 9px; height: 9px;
+    border-right: 2px solid var(--sage); border-bottom: 2px solid var(--sage);
+    transform: translateY(-70%) rotate(45deg); transition: transform 0.25s ease;
+  }
+  .faq-item[open] summary::after { transform: translateY(-20%) rotate(-135deg); }
+  .faq-item summary:hover { background: var(--cream); }
+  .faq-answer { padding: 2px 24px 22px; color: var(--muted); font-size: 0.92rem; line-height: 2; }
+  .faq-answer a { color: var(--sage-dark); font-weight: 700; }
+  @media (max-width: 520px) {
+    .faq-item summary { padding: 16px 44px 16px 18px; font-size: 0.92rem; }
+    .faq-item summary::after { right: 20px; }
+    .faq-answer { padding: 2px 18px 18px; font-size: 0.88rem; }
+  }
   .profile { background: var(--white); }
   .profile-grid {
     display: grid; grid-template-columns: 300px 1fr; gap: 50px; max-width: 1080px; margin: 0 auto; align-items: start;
@@ -1163,6 +1274,7 @@
       <li><a href="#program">プログラム</a></li>
       <li><a href="#schedule">スケジュール</a></li>
       <li><a href="#profile">プロフィール</a></li>
+      <li><a href="#faq">よくある質問</a></li>
       <li><a href="#instagram">Instagram</a></li>
       <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
       <li class="nav-social-item">
@@ -1576,7 +1688,7 @@
         <div class="program-img"><img src="images/hosenji-class.jpg" alt="法泉寺での寺ヨガの様子" loading="lazy"></div>
         <span class="program-badge">大人向け</span>
         <h4>寺ヨガ</h4>
-        <p>法泉寺（毎月第3日曜）、西方寺（隔月・第1土曜）にて開催。高台の本堂で心身を整えます。</p>
+        <p>法泉寺（月1回・日曜の朝）、西方寺（隔月・第1土曜）にて開催。高台の本堂で心身を整えます。</p>
       </div>
       <div class="program-card">
         <div class="program-img"><img src="images/kodomo-yoga.jpg" alt="こどもヨーガで両手を上げる子どもたち" loading="lazy"></div>
@@ -1635,7 +1747,7 @@
             <span class="temple-approach">動いて整える</span>
             <p class="temple-approach-desc">身体から心へアプローチする時間</p>
             <p class="temple-pillar-catch">動くことからはじまる、<br>心を整える60分。</p>
-            <p class="temple-pillar-note">静かな座禅堂で、呼吸に意識を向けながら身体を心地よく動かします。</p>
+            <p class="temple-pillar-note">静かな座禅堂で、呼吸に意識を向けながら身体を心地よく動かします。商工会議所の向かい、街なかの禅寺です。</p>
           </a>
           <a class="temple-pillar" href="#schedule">
             <h4>西方寺 ご本堂｜大人の寺子屋</h4>
@@ -1652,7 +1764,7 @@
       <span class="program-badge">教育・介護・福祉・医療関係者へ</span>
       <h3>研修：人的環境支援</h3>
       <span class="catch">MBPBS（Mindfulness-Based Positive Behavior Support）</span>
-      <p>子どもを取り巻く教育関係者にとどまらず、介護・福祉・医療の現場で人を支える方々へ向けた研修です。マインドフルネスとトラウマインフォームドケアの眼差しから、支援する側の組織に与える影響を見つめ直します。「気づき」から「立ち止まった対応」へ。五感を活かし、心・身体・社会のつながりを育むウェルネスプログラムとして、自ら制御し選択できる力を育みます。</p>
+      <p>子どもを取り巻く教育関係者にとどまらず、介護・福祉・医療の現場で人を支える方々へ向けた研修です。マインドフルネスとトラウマインフォームドケアの眼差しから、支援する側の組織に与える影響を見つめ直します。「気づき」から「立ち止まった対応」へ。五感を活かし、心・身体・社会のつながりを育むウェルネスプログラムとして、自ら制御し選択できる力を育みます。企業・団体のメンタルヘルス対策や福利厚生としてもご活用いただけます。</p>
       <div class="training-grid">
         <div>気づき → 立ち止まった対応へ</div>
         <div>後悔や罪悪感の予防</div>
@@ -1694,6 +1806,75 @@
     <p class="schedule-note">※日程は変更になる場合があります。最新の情報は各講座の詳細ページでご確認ください。</p>
 
     <div id="standaloneSection"></div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="section-tag center">FAQ</span>
+      <h2 class="section-title center">よくある質問</h2>
+      <p class="section-lead center">はじめてご参加くださる方から、よくいただくご質問をまとめました。</p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>寺ヨガは宗教的な行事ですか？ 檀家でなくても参加できますか？</summary>
+        <div class="faq-answer">宗教的な行事ではありません。会場としてお寺の座禅堂・ご本堂をお借りしています。檀家の方でなくても、どなたでもご参加いただけます。静かな空間で身体を心地よく動かし、ゆっくり息を深くしていく時間です。</div>
+      </details>
+      <details class="faq-item">
+        <summary>ヨガは初めてですが、大丈夫ですか？ 体がかたくても？</summary>
+        <div class="faq-answer">大丈夫です。むしろ、そういう方にこそ体験していただきたいと思っています。ポーズが上手にできることは目指していません。「いま、自分のからだはこう感じている」と気づくことが、このヨーガの中心です。ご自身の呼吸に合わせて、無理のない範囲で動いてください。</div>
+      </details>
+      <details class="faq-item">
+        <summary>男性も参加できますか？</summary>
+        <div class="faq-answer">はい、男性の方もご参加いただけます。法泉寺の寺ヨガは、経営者・管理職の方にもご案内しています。頭を休めたいときこそ、からだから整えてみてください。</div>
+      </details>
+      <details class="faq-item">
+        <summary>どこで開催していますか？</summary>
+        <div class="faq-answer">高松市内の寺院（法泉寺・西方寺）、サンサン館みき（香川県三木町）、リビングカルチャーセンター高松校、瀬戸内フィットネスのほか、放課後児童クラブ・子育て支援施設・地域コミュニティなど、高松市周辺6拠点で活動しています。法泉寺は、商工会議所の向かいにある街なかの禅寺です。</div>
+      </details>
+      <details class="faq-item">
+        <summary>法泉寺の寺ヨガは、いつ開催していますか？</summary>
+        <div class="faq-answer">月1回、日曜の朝9時30分から10時30分までです。第何日曜かは月によって変わりますので、開催日は<a href="#schedule">スケジュール</a>でご確認ください。</div>
+      </details>
+      <details class="faq-item">
+        <summary>参加費はいくらですか？</summary>
+        <div class="faq-answer">寺ヨガ（法泉寺・西方寺）は1回2,000円、ママのためのYOGA with kidsも1回2,000円です。こどもヨーガといすヨーガは、会場によって参加費が異なります（こどもヨーガは1回880円から、いすヨーガは体験1回1,650円から）。オンラインのセルフケア動画は1,000円〜2,500円です。会場へ直接お申し込みいただく講座は、各会場の規定によりますので、くわしくは<a href="#schedule">スケジュール</a>の各講座をご確認ください。</div>
+      </details>
+      <details class="faq-item">
+        <summary>ヨガマットや着替えは必要ですか？</summary>
+        <div class="faq-answer">法泉寺の寺ヨガは、ヨガマットまたはバスタオルと、飲み物をお持ちください。西方寺の寺ヨガは持ち物も着替えも不要です。普段着のまま、そのままお越しいただけます。</div>
+      </details>
+      <details class="faq-item">
+        <summary>子どもを連れて参加できますか？</summary>
+        <div class="faq-answer">「ママのためのYOGA with kids」（法泉寺 座禅堂・45分・1回2,000円・定員10組）は、お子さんを連れてご参加いただけます。泣いても、動き回っても大丈夫です。お子さんも一緒に楽しめる動きを取り入れながら、無理のないペースで進めます。</div>
+      </details>
+      <details class="faq-item">
+        <summary>定員は何名ですか？</summary>
+        <div class="faq-answer">法泉寺・西方寺の寺ヨガは定員10名、ママのためのYOGA with kidsは定員10組です。</div>
+      </details>
+      <details class="faq-item">
+        <summary>申し込みと支払いの方法を教えてください。</summary>
+        <div class="faq-answer">このサイトの<a href="booking.html">お申し込みフォーム</a>からお進みください。お支払いはPayPay決済またはゆうちょ銀行振込で、原則として事前決済制です。決済の確認をもって予約確定となります。会場が主催する講座は、各会場へ直接お申し込みください。</div>
+      </details>
+      <details class="faq-item">
+        <summary>キャンセルはできますか？</summary>
+        <div class="faq-answer">お支払い後のご返金はいたしかねます。前日までにご連絡いただければ、別の日程へお振り替えいただけます。体調不良の場合はご相談ください。主催者都合による中止の場合は、全額返金いたします。</div>
+      </details>
+      <details class="faq-item">
+        <summary>オンラインで受けられますか？</summary>
+        <div class="faq-answer">1回8〜10分のセルフケア動画をご用意しています。ご入金の確認後、公式LINEより視聴URLをお送りします。</div>
+      </details>
+      <details class="faq-item">
+        <summary>園・学校・施設での研修をお願いできますか？</summary>
+        <div class="faq-answer">はい。教育・介護・福祉・医療の現場の方や、保護者の方へ向けた研修・ワークショップを行っています。MBPBS（Mindfulness-Based Positive Behavior Support）をベースに、マインドフルネスとトラウマインフォームドケアの視点から、支援する側ご自身を見つめ直す内容です。企業・団体のメンタルヘルス対策や福利厚生としてもご活用いただけます。<a href="#contact">お問い合わせフォーム</a>または公式LINEよりご相談ください。</div>
+      </details>
+      <details class="faq-item">
+        <summary>こどもヨーガは、普通のキッズヨガと何が違いますか？</summary>
+        <div class="faq-answer">単にポーズをとるだけではなく、保育・教育・福祉・心理の学問的な裏付けをベースにしています。ポーズやふれあいあそびの中で前庭覚・固有覚・触覚をたっぷり使い、感覚統合を育てます。上手にできることは目指しません。「いま、自分のからだはこう感じている」と気づけること。その積み重ねが、学びにも、人との関わりにも、生きる力の土台になります。</div>
+      </details>
+    </div>
   </div>
 </section>
 
@@ -1815,6 +1996,7 @@
         <h4>プログラム</h4>
         <a href="#program">プログラム一覧</a>
         <a href="#schedule">スケジュール</a>
+        <a href="#faq">よくある質問</a>
         <a href="#contact">お問い合わせ</a>
       </div>
       <div class="footer-nav-col">
